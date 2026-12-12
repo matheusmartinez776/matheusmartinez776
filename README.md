@@ -1,0 +1,35 @@
+# Hi, I'm Matheus Martinez
+
+**Systems Analysis and Development | Data & Artificial Intelligence**
+
+## About Me
+
+My academic background is in Systems Analysis and Development and Information Technology. My professional interests include Artificial Intelligence, Generative AI, Data Analysis, and Automation. I am continuously developing my technical skills through academic projects, practical exercises, and professional courses.
+
+## Technical Skills
+
+| Category | Technologies |
+| --- | --- |
+| Programming | Python, JavaScript |
+| Databases | SQL, MySQL |
+| Artificial Intelligence | Generative AI, Prompt Engineering, Machine Learning Fundamentals |
+| Web Development | HTML, CSS, Node.js, Express.js |
+| Tools | Git, GitHub |
+
+## Academic Projects
+
+- Financial Statement with MySQL
+- Inventory Management System with Python
+- Digital Workout Management System
+- Cultural Events Platform Prototype
+- Financial Transfer REST API
+
+## Currently Learning
+
+- Artificial Intelligence and Machine Learning
+- Python for Data Science
+- Generative AI and Automation
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/matheus-martinez-de-oliveira-5451b226a/)
