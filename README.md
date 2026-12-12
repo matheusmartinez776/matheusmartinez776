@@ -19,7 +19,7 @@ My academic background is in Systems Analysis and Development and Information Te
 ## Academic Projects
 
 - [Financial Statement with MySQL](https://github.com/matheusmartinez776/financial-statement-mysql)
-- Inventory Management System with Python
+- [Inventory Management System with Python](https://github.com/matheusmartinez776/inventory-management-python)
 - Digital Workout Management System
 - Cultural Events Platform Prototype
 - Financial Transfer REST API
