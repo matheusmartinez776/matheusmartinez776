@@ -26,6 +26,8 @@ My academic background is in Systems Analysis and Development and Information Te
 
 - [Generative AI Assistant](https://github.com/matheusmartinez776/generative-ai-assistant) — Python, Streamlit, lexical RAG, optional LLM API, citation validation and automated retrieval evaluation.
 
+- [AI Automation Pipeline](https://github.com/matheusmartinez776/ai-automation-pipeline) — Python, support-ticket triage, optional LLM suggestions, human-review flags and automated reporting.
+
 ## Academic Projects
 
 - [Financial Statement with MySQL](https://github.com/matheusmartinez776/financial-statement-mysql)
