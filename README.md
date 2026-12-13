@@ -20,6 +20,8 @@ My academic background is in Systems Analysis and Development and Information Te
 
 - [E-Commerce Sales Exploratory Data Analysis](https://github.com/matheusmartinez776/exploratory-data-analysis) — Python, Pandas, NumPy and Matplotlib; analysis of 541,909 real retail transaction lines, with automated tests and reproducible CI.
 
+- [E-Commerce SQL Data Analytics](https://github.com/matheusmartinez776/sql-data-analytics) — MySQL 8, CTEs, window functions, RFM and logistics analysis on 99,441 real Olist orders, with reproducible CI.
+
 ## Academic Projects
 
 - [Financial Statement with MySQL](https://github.com/matheusmartinez776/financial-statement-mysql)
