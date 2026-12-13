@@ -24,6 +24,8 @@ My academic background is in Systems Analysis and Development and Information Te
 
 - [Customer Churn Prediction](https://github.com/matheusmartinez776/customer-churn-prediction) — Python, Scikit-learn, stratified cross-validation and classification on 7,043 IBM sample customers; held-out ROC-AUC 0.8419.
 
+- [Generative AI Assistant](https://github.com/matheusmartinez776/generative-ai-assistant) — Python, Streamlit, lexical RAG, optional LLM API, citation validation and automated retrieval evaluation.
+
 ## Academic Projects
 
 - [Financial Statement with MySQL](https://github.com/matheusmartinez776/financial-statement-mysql)
