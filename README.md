@@ -16,6 +16,10 @@ My academic background is in Systems Analysis and Development and Information Te
 | Web Development | HTML, CSS, Node.js, Express.js |
 | Tools | Git, GitHub |
 
+## Data & AI Portfolio
+
+- [E-Commerce Sales Exploratory Data Analysis](https://github.com/matheusmartinez776/exploratory-data-analysis) — Python, Pandas, NumPy and Matplotlib; analysis of 541,909 real retail transaction lines, with automated tests and reproducible CI.
+
 ## Academic Projects
 
 - [Financial Statement with MySQL](https://github.com/matheusmartinez776/financial-statement-mysql)
