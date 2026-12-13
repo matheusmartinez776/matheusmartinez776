@@ -22,6 +22,8 @@ My academic background is in Systems Analysis and Development and Information Te
 
 - [E-Commerce SQL Data Analytics](https://github.com/matheusmartinez776/sql-data-analytics) — MySQL 8, CTEs, window functions, RFM and logistics analysis on 99,441 real Olist orders, with reproducible CI.
 
+- [Customer Churn Prediction](https://github.com/matheusmartinez776/customer-churn-prediction) — Python, Scikit-learn, stratified cross-validation and classification on 7,043 IBM sample customers; held-out ROC-AUC 0.8419.
+
 ## Academic Projects
 
 - [Financial Statement with MySQL](https://github.com/matheusmartinez776/financial-statement-mysql)
