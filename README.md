@@ -4,7 +4,7 @@
 
 ## About Me
 
-My academic background is in Systems Analysis and Development and Information Technology. My professional interests include Artificial Intelligence, Generative AI, Data Analysis, and Automation. I am continuously developing my technical skills through academic projects, practical exercises, and professional courses.
+I hold a degree in Systems Analysis and Development and a technical qualification in Information Technology. I am seeking an entry-level opportunity in Data and Artificial Intelligence, with interests in Data Analytics, Machine Learning, Generative AI and Intelligent Automation. My GitHub portfolio includes five academic projects and five AI-assisted educational Data and AI projects.
 
 ## Technical Skills
 
